@@ -28,6 +28,9 @@ a{text-decoration:none;color:inherit}
 .links a{white-space:nowrap}
 .links a:hover{color:#18240f}
 .navcall{padding:11px 16px;border-radius:999px;background:#fff;color:var(--green2)!important;white-space:nowrap}
+.social-nav{display:inline-flex;gap:12px;align-items:center}
+.social-nav a{color:#fff;display:inline-flex;transition:color .15s}
+.social-nav a:hover{color:var(--green)}
 .menu-btn{display:none;border:1px solid rgba(255,255,255,.4);background:transparent;color:#fff;border-radius:11px;padding:10px 14px;font-weight:900;font:inherit;cursor:pointer}
 
 /* Hero */
