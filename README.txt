@@ -139,3 +139,12 @@ REVISIÓN ADICIONAL (nueva regla de menú móvil, a petición del cliente):
 - Verificado de nuevo: el checklist de 7 puntos y la franja de
   insignias reubicada ya estaban aplicados de pasadas anteriores; no
   requerían cambios.
+
+REDISEÑO VISUAL (dic. 2026):
+- Portada, /servicios y /blog con la misma cabecera, pie y estilos.
+- Textos, enlaces, formulario, chat y analítica sin cambios. Logo original
+  ThermoTech en blanco transparente (assets/img/logo-thermotech.webp),
+  también en la furgoneta y la caja. Teléfono quitado de la cabecera
+  a petición del cliente.
+- Imágenes generadas en Google Flow y optimizadas en assets/img
+  (WebP). Tipografía Figtree servida desde assets/fonts.
