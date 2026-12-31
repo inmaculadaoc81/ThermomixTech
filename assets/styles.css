@@ -50,9 +50,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 .hero{position:relative;overflow:hidden;padding:44px 0 52px;background:#f3f4f1}
 .hero-img{position:absolute;inset:0}
 /* tamaño fijo: la máquina queda centrada entre el texto y la tarjeta en cualquier ancho */
-.hero-img img{position:absolute;left:calc(50% - 1456px);top:calc(50% - 395px);width:2720px;height:759px;max-width:none}
+.hero-img img{position:absolute;left:calc(50% - 1599px);top:calc(50% - 510px);width:2912px;height:911px;max-width:none}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,255,255,.88) 0,rgba(255,255,255,.62) 32%,rgba(255,255,255,0) 47%);pointer-events:none}
-.hero-grid{display:grid;grid-template-columns:minmax(0,560px) 330px;justify-content:space-between;align-items:center;min-height:560px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,530px) 310px;justify-content:space-between;align-items:center;min-height:560px}
 .hero-copy,.info{position:relative;z-index:2}
 .eyebrow,.kicker,.info .label{color:var(--green2);font-size:13px;font-weight:800;letter-spacing:.5px;text-transform:uppercase;line-height:1.35}
 .eyebrow{max-width:470px;margin-bottom:12px}
@@ -240,6 +240,9 @@ footer{background:#03180b;color:#fff;padding:32px 0}
   .fast-grid{grid-template-columns:1.1fr 1fr}
   .ticks{grid-column:1/-1;grid-template-columns:repeat(3,1fr)}
   .steps-wrap,.trust-wrap{grid-template-columns:1fr;gap:24px}
+}
+@media(max-width:1240px){
+  .hero-img img{transform:scale(.84);transform-origin:1709px 483px}
 }
 @media(max-width:1100px){
   .hero-grid{grid-template-columns:minmax(0,1fr) 310px;gap:24px}
